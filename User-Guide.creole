@@ -1,0 +1,22 @@
+Welcome to Aleph! Please use this user guide to navigate through all the rich features Aleph provides.
+
+* Queries
+** Specialized query writing/execution REPL view
+** Download and share results
+** Create C3 visualizations
+** Browse sortable index of queries
+** Query search by full text or attributes (author, title, or tags)
+** Query versions backed by github - access to commit diffs, and history
+** Annotate query versions with comments
+** Share queries and groups of queries by link (search terms in the URL)
+* Alerts
+** Write queries as alerts
+** Email interested parties when metrics reach a configurable threshold
+* Snippets
+** Store frequently used SQL syntax
+** Integrated with the autocomplete feature in Queries
+* Schemas
+** Search metadata: schemas, tables, and columns
+** Ability to document columns with descriptions
+* Inflight
+** Check the status of running queries
